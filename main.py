@@ -62,7 +62,7 @@ def create_full_bleed_wallpaper(image_path, target_width=1080, target_height=192
 
     return final_canvas
 
-# --- COMMAND LINE INTERFACE ---
+# --- COMMAND LINE INTERFACE --- 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Create a full-bleed blurred wallpaper from an image.")
     
